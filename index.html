@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Inventory System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Inventory Tracking System</h1>
+
+    <!-- Add / Update Section -->
+    <h2>Add / Update Item</h2>
+    <div class="form">
+        <input type="text" id="itemName" placeholder="Item Name">
+        <input type="number" id="quantity" placeholder="Quantity">
+
+        <select id="unit">
+            <option value="kg">Kilogram (kg)</option>
+            <option value="g">Gram (g)</option>
+            <option value="liters">Liters</option>
+            <option value="ml">Milliliters (ml)</option>
+            <option value="pieces">Pieces</option>
+        </select>
+
+        <button onclick="addItem()">Add / Update</button>
+    </div>
+
+    <!-- Search Section -->
+    <h2>Search Item</h2>
+    <div class="form">
+        <input type="text" id="searchName" placeholder="Enter item name">
+        <button onclick="searchItem()">Search</button>
+    </div>
+
+    <!-- Remove Section -->
+    <h2>Remove Item</h2>
+    <div class="form">
+        <input type="text" id="removeName" placeholder="Enter item name">
+        <button class="remove-btn" onclick="removeItem()">Remove</button>
+    </div>
+
+    <div id="message"></div>
+
+    <!-- Inventory Table -->
+    <h2>Inventory List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Item Name</th>
+                <th>Quantity (Standard Measure)</th>
+            </tr>
+        </thead>
+        <tbody id="inventoryTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
